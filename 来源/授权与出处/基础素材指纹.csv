@@ -1,0 +1,71 @@
+﻿素材包,文件,SHA256
+MPFB2,完整来源包,04e30a726c7a75511302ae3f4d2ce2ffbeba86da8c9750e4af344ed1b5ccbfe4
+MPFB2,mpfb2-master/src/mpfb/data/3dobjs/base.obj,8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c
+MPFB2,mpfb2-master/src/mpfb/data/rigs/standard/weights.game_engine.json,9f4a773e74ce5ba08415b4f30070338e9f75bae5971b5075b10cd6b9caa58473
+MPFB2,mpfb2-master/src/mpfb/data/rigs/standard/rig.game_engine.json,b324ddb4b707721c19630bfadb87c3e3b38eed3b6e4590bb3cead43ea918f799
+MPFB2,mpfb2-master/src/mpfb/data/mesh_metadata/basemesh_vertex_groups.json,8cb1417bc55ae5ec8aa99f90734e81ed5fbb556511ff6a2c00e0534b70911444
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/asian-male-young.target.gz,0928ed8b9f08f60afb9884cf9e9f33a939ed3a85d7f136de9ccc88a76981d6d7
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/caucasian-male-young.target.gz,ffe69537e53148edff2776204ba48cf3bf1f3cbc72966592c8a562ab80b07333
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/universal-male-young-averagemuscle-averageweight.target.gz,e814651195c53971503d9823d6841216718a561951ef064f81d132297f4fa494
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/universal-male-young-averagemuscle-minweight.target.gz,e4a993057e265088e082ee2aeccc860505e759b27251dc63a78314e1f8c78a16
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/universal-male-young-maxmuscle-averageweight.target.gz,833caafc302bd9306de494f32ee1bc51d3a2e6641183329b031ac06ef0f4277e
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/universal-male-young-maxmuscle-minweight.target.gz,0323cb5c604d13207d1a10ade8ce165df1cbf14d91de48ad959a082297669905
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/asian-male-old.target.gz,8f931e96529904375a442c77be0c31d60ace6c0461645ed7ab1a43a3c378a247
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/caucasian-male-old.target.gz,123cb7758c86aa2aa71d80ea0c8f5f4b3e96f394180edc1682e34720c4949df6
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/universal-male-old-averagemuscle-averageweight.target.gz,3721ecc3f7a6af1d7c22ef20c709b1d37402445b3d203fe31e762b12356b59a6
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/universal-male-old-averagemuscle-minweight.target.gz,c9698e079ab31870666948b804c1f3b633338c16a216e2494ede7809969dee40
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/universal-male-old-maxmuscle-averageweight.target.gz,d2443e0ce0b3acc60ee68e5617ab15c9ee2dffc646ef4ea2411ab4d123310327
+MPFB2,mpfb2-master/src/mpfb/data/targets/macrodetails/universal-male-old-maxmuscle-minweight.target.gz,7636801e3281c99fc0738d1e89685141fe5b31627fcb16e183b329b343a07d86
+MPFB2,mpfb2-master/src/mpfb/data/targets/head/head-rectangular.target.gz,a4ff15dbcda4164e823c7a6f00c234cc62cb136b1c568198c7980bf9f2d358f2
+MPFB2,mpfb2-master/src/mpfb/data/targets/head/head-square.target.gz,94b484ae145970e5368706d4f42711f50e18fcbf7d9f1ee800572c3fa69f855a
+MPFB2,mpfb2-master/src/mpfb/data/targets/head/head-age-incr.target.gz,ea5b7b9404daa1f6b8ea14a11a0e8ae6a082e98d0d65f63cc2150057a168e396
+MPFB2,mpfb2-master/src/mpfb/data/targets/chin/chin-width-incr.target.gz,68764b6ec7c923597beaaf643f71c41f00c93639d9bb522c169c279db2ad299e
+MPFB2,mpfb2-master/src/mpfb/data/targets/chin/chin-bones-incr.target.gz,72c76aeb7956fb083aaf0d5efa00b2cdfa0f328eefc01d5e28f4610719de50c3
+MPFB2,mpfb2-master/src/mpfb/data/targets/chin/chin-prominent-incr.target.gz,e0d5ec5e213b88719def0f43ddaa7107796fc02f7447e2b2f140d9fe513a6ac8
+MPFB2,mpfb2-master/src/mpfb/data/targets/nose/nose-scale-depth-incr.target.gz,49f63b72f04f637ed38061acce579c0948d29175d949bf21e6bfed354c0a10bf
+MPFB2,mpfb2-master/src/mpfb/data/targets/nose/nose-hump-incr.target.gz,ca6649d78752cca02fdb37f10804e021713b4fbfe2f85136e12b5787cc654aa6
+MPFB2,mpfb2-master/src/mpfb/data/targets/nose/nose-point-down.target.gz,58498fbb0b77572e90bf4fd50ca30f4cb6c402a5720b0161b26a8497f897ded6
+MPFB2,mpfb2-master/src/mpfb/data/targets/nose/nose-width2-incr.target.gz,c33140385195e670d434e43861621eb477cfba4e438cdc4762d9a3c8371cb65a
+MPFB2,mpfb2-master/src/mpfb/data/targets/nose/nose-width3-decr.target.gz,2b9f96444fcc2817b42703860050ddc0c9efd105fd99c43b254d1a56aca0e0f0
+MPFB2,mpfb2-master/src/mpfb/data/targets/mouth/mouth-trans-backward.target.gz,2dab6b7ec52c47ee09c7eed0a469e55e1cbcad254a877de10e7d6d2feb17be47
+MPFB2,mpfb2-master/src/mpfb/data/targets/mouth/mouth-angles-down.target.gz,5c760f5bd32c6f7a0c3298840dcad2bc4a20eaf5dd167a7a548553d5c0e1f5d5
+MPFB2,mpfb2-master/src/mpfb/data/targets/mouth/mouth-scale-horiz-incr.target.gz,3bd6ff8195f77f0bcb586f3efec0eea1ae615eecba516e4d121025e40ed0ead2
+MPFB2,mpfb2-master/src/mpfb/data/targets/mouth/mouth-upperlip-height-decr.target.gz,4fc144cee0d3fe91d69fc4192903e17f108eab99950685815be1ebb52ab69bbc
+MPFB2,mpfb2-master/src/mpfb/data/targets/mouth/mouth-lowerlip-volume-decr.target.gz,01d4f0c2889b43d3b97e4c7c6179d1217214a7caa0073db36d09b2b4b6edcf18
+MPFB2,mpfb2-master/src/mpfb/data/targets/neck/neck-scale-horiz-incr.target.gz,8428be2a7c0e1554dbf6bb516e6ffbdfa564a8cc94d6a9ff08580c0127e44aeb
+MPFB2,mpfb2-master/src/mpfb/data/targets/neck/neck-scale-depth-incr.target.gz,c80de7e4c766b51a0a20f732f9153114686c4fe79adb4846d0aec00f7ea16883
+MPFB2,mpfb2-master/src/mpfb/data/targets/torso/torso-vshape-incr.target.gz,e1fb879d1a59229f0127af161f7dcdb6a476b734ed3bcf84bea2b379590ce371
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyebrows/eyebrows-trans-down.target.gz,9f5bbb848e40d3a320492dd08ef8d1a926b50c7fd1ca279cf8f573e0f0cdd589
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyebrows/eyebrows-trans-forward.target.gz,7bc54f886d3c2776829e47a7ed8b26d1e730ee473424fde7f3ff35137990f949
+MPFB2,mpfb2-master/src/mpfb/data/targets/forehead/forehead-temple-decr.target.gz,5d14ac1b6b557a019f047a36af2685e03891c1d8e79ffd00030285bb45ecbdab
+MPFB2,mpfb2-master/src/mpfb/data/targets/cheek/l-cheek-bones-incr.target.gz,ea5aa60abcc2926e61cdabf5d40701c2b23b3f8027f949cea0b80bcbc55df301
+MPFB2,mpfb2-master/src/mpfb/data/targets/cheek/l-cheek-volume-decr.target.gz,202ff036e39abea154e0896ad34641184c5e8b77610dca9e1e8e4ce4a5db1bc4
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyes/l-eye-bag-incr.target.gz,45bd5a9415b7da13e42fb1b8f33e8023d2948cdfa27e40cf393496e827d754b4
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyes/l-eye-height2-decr.target.gz,516b10048290ce14704b8ff372f1e2f2367545ccdd2057c7b4f97f166fd2ff55
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyes/l-eye-epicanthus-in.target.gz,0dd894060ea9f420c7db57599d228e5df59f8836f794eb3172668c02dd4ef7ef
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyes/l-eye-corner2-up.target.gz,6ea4c8f018c1a54822d10f3abf68e112365541dce1d0e81ef7db01b189c28b29
+MPFB2,mpfb2-master/src/mpfb/data/targets/cheek/r-cheek-bones-incr.target.gz,c608528b9e5e1c670179cfb502dab3d9478a77bb942f7c8186cd072a7369e9b9
+MPFB2,mpfb2-master/src/mpfb/data/targets/cheek/r-cheek-volume-decr.target.gz,ea12455c7a85e7b3b5e6e4882b4b68823a00bcaef4ea048cc49be452a139c1bc
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyes/r-eye-bag-incr.target.gz,552483d9b4cd846d5bc864e6866d8bc9db79fdf44233cb30be2d084e5d4373d0
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyes/r-eye-height2-decr.target.gz,b53bacabd4b07a5fbe90e28dcb09b4a8f8f727682bdd27dfb124db5211d3cf89
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyes/r-eye-epicanthus-in.target.gz,ec5e5b256e6529b0791cae2d7dc29f1aedaf381b6930d1d38c01c72643276bcc
+MPFB2,mpfb2-master/src/mpfb/data/targets/eyes/r-eye-corner2-up.target.gz,a295f78da108875885ace05e059e5949cd67aeb4cfca7524950ed2b6e77d1682
+MPFB2,mpfb2-master/src/mpfb/data/targets/expression/units/asian/eye-left-closure.target.gz,0d52fee2d66b933ece83f3c7aa48e85bfe85e8adbed0931dbd37025866a1a67d
+MPFB2,mpfb2-master/src/mpfb/data/targets/expression/units/asian/eye-right-closure.target.gz,0c99a5f559a1d67f630a329b9724fe3742a2c35709b8baa8a6d37903f35b9b77
+MPFB2,mpfb2-master/src/mpfb/data/targets/expression/units/asian/eye-left-slit.target.gz,fd52d7390efc03d5d8d1d1b94e0e56d157950038adfa783242658394e49314f8
+MPFB2,mpfb2-master/src/mpfb/data/targets/expression/units/asian/eye-right-slit.target.gz,24be25615e6d6069939911ff975ed7410330b277291a5819231f2f4a458a5e3f
+MPFB2,mpfb2-master/src/mpfb/data/targets/expression/units/asian/mouth-compression.target.gz,c1dad4335810949a4591794023de4cf502a677c0aa59d40f7e70b99d4aac20c1
+MPFB2,mpfb2-master/src/mpfb/data/targets/expression/units/asian/mouth-corner-puller.target.gz,d881bb8feda2637bdaef2c7d7c6bed12f0be5914949e5a2cb9b06a583af412c0
+MPFB2,mpfb2-master/src/mpfb/data/targets/expression/units/asian/mouth-open.target.gz,b52bbe631152844bb7b835c0f98d12ab0a1c0689e02e067b239d8349ccf9aab2
+MakeHuman CC0,完整来源包,b542127a8e25547c7c29c19f2d1d2adb9a664c80396ecd694095dbc8028a0107
+MakeHuman CC0,skins/old_asian_male/old_lightskinned_male_diffuse2.png,8b3232676c5b271b4f44ead68845155d93f15de641b6819561781e16701a6c59
+MakeHuman CC0,skins/old_asian_male/old_asian_male.mhmat,2a65f6268555f9cbe0b8824aa2113a60aa706993d45e6ed6d84ac05ab1d54066
+MakeHuman CC0,skins/young_asian_male/young_asian_male.mhmat,9fdfc9863cd15d1359311435f2da7de3906f81d6eea549fba6bf14cd82ceb6a0
+MakeHuman CC0,skins/young_asian_male/young_lightskinned_male_diffuse3.png,f50016a5507fc687dc8df06599c8ea48de950cd185de33a71cafc1319ddab4d5
+MakeHuman CC0,eyebrows/eyebrow009/eyebrow009.mhmat,53eca588d5de9378b60f22153d212485e1c76ea907ffc8f5f97b6ca824fe55b0
+MakeHuman CC0,eyebrows/eyebrow009/eyebrow009.png,4d33c85718ca5accf44625652daf0ae6e8cc007ed8138280e4d95601717910c3
+MakeHuman CC0,eyebrows/eyebrow009/eyebrow009.mhclo,14819547ba73a98baac1f6eb445e19c22010d2ea30b8a15ee0ca8767c0f3e509
+MakeHuman CC0,eyebrows/eyebrow009/eyebrow009.obj,037a2edb3252e1fe4a57e63dcb1598916609fd0339f2b453b2f71e9c4cbd481c
+MakeHuman CC0,eyes/high-poly/high-poly.obj,da2493215b708a344c33dc72f2a9a5b8fa985dcc5a70ad3b208995cf871da8e1
+MakeHuman CC0,eyes/high-poly/high-poly.mhclo,b183cfe37120ab726f9b3f2ea6cd3a64c44ce7b4bd91a77c841cf70c04f83a0d
+MakeHuman CC0,eyes/materials/brown_eye.png,4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b

@@ -1,0 +1,9 @@
+*.blend[0-9]*
+*.blend@
+*.tmp
+*.log
+__pycache__/
+导出/
+导出预览/
+Thumbs.db
+.DS_Store
